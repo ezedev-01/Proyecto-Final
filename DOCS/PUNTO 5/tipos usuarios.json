@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "tusr_01",
+    "codigo": "free",
+    "nombre": "Gratuito",
+    "limite_listas": 5,
+    "puede_compartir": false
+  },
+  {
+    "_id": "tusr_02",
+    "codigo": "pro",
+    "nombre": "Pro",
+    "limite_listas": 50,
+    "puede_compartir": true
+  },
+  {
+    "_id": "tusr_03",
+    "codigo": "equipo",
+    "nombre": "Equipo",
+    "limite_listas": 200,
+    "puede_compartir": true
+  },
+  {
+    "_id": "tusr_04",
+    "codigo": "admin",
+    "nombre": "Administrador",
+    "limite_listas": 999,
+    "puede_compartir": true
+  }
+]

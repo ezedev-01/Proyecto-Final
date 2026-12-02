@@ -1,0 +1,60 @@
+[
+  {
+    "_id": "hac_01",
+    "propietario_nombre": "Valeria Ríos",
+    "propietario_email": "valeria.rios@ejemplo.com",
+    "tipo_usuario_id": "tusr_02",
+    "tipo_tarea_id": "ttsk_01",
+    "titulo": "Preparar presentación del sprint",
+    "completada": false,
+    "prioridad": "alta",
+    "fecha_vencimiento": "2026-12-04T17:00:00Z",
+    "subtareas": [
+      { "id": "sub_01", "titulo": "Revisar métricas de avance", "completada": true },
+      { "id": "sub_02", "titulo": "Armar diapositivas de bloqueos", "completada": false }
+    ],
+    "creado_en": "2026-12-01T10:30:00Z"
+  },
+  {
+    "_id": "hac_02",
+    "propietario_nombre": "Martín Sosa",
+    "propietario_email": "martin.sosa@ejemplo.com",
+    "tipo_usuario_id": "tusr_03",
+    "tipo_tarea_id": "ttsk_02",
+    "titulo": "Entregar práctico de bases de datos",
+    "completada": false,
+    "prioridad": "alta",
+    "fecha_vencimiento": "2026-12-05T23:59:00Z",
+    "subtareas": [
+      { "id": "sub_03", "titulo": "Probar consultas e índices", "completada": true },
+      { "id": "sub_04", "titulo": "Redactar ejemplos del README", "completada": false }
+    ],
+    "creado_en": "2026-11-28T15:40:00Z"
+  },
+  {
+    "_id": "hac_03",
+    "propietario_nombre": "Lucía Benítez",
+    "propietario_email": "lucia.benitez@ejemplo.com",
+    "tipo_usuario_id": "tusr_02",
+    "tipo_tarea_id": "ttsk_03",
+    "titulo": "Coordinar revisión del calefón",
+    "completada": false,
+    "prioridad": "media",
+    "fecha_vencimiento": "2026-12-10T12:00:00Z",
+    "subtareas": [],
+    "creado_en": "2026-12-02T08:20:00Z"
+  },
+  {
+    "_id": "hac_04",
+    "propietario_nombre": "Diego Paredes",
+    "propietario_email": "diego.paredes@ejemplo.com",
+    "tipo_usuario_id": "tusr_01",
+    "tipo_tarea_id": "ttsk_04",
+    "titulo": "Comprar café, frutas y pan integral",
+    "completada": true,
+    "prioridad": "baja",
+    "fecha_vencimiento": "2026-12-02T19:00:00Z",
+    "subtareas": [],
+    "creado_en": "2026-12-01T19:15:00Z"
+  }
+]

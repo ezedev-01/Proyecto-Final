@@ -1,0 +1,30 @@
+[
+  {
+    "_id": "ttsk_01",
+    "codigo": "trabajo",
+    "nombre": "Trabajo",
+    "color": "#2563EB",
+    "requiere_fecha_limite": true
+  },
+  {
+    "_id": "ttsk_02",
+    "codigo": "estudio",
+    "nombre": "Estudio",
+    "color": "#D97706",
+    "requiere_fecha_limite": true
+  },
+  {
+    "_id": "ttsk_03",
+    "codigo": "hogar",
+    "nombre": "Hogar",
+    "color": "#16A34A",
+    "requiere_fecha_limite": false
+  },
+  {
+    "_id": "ttsk_04",
+    "codigo": "compras",
+    "nombre": "Compras",
+    "color": "#9333EA",
+    "requiere_fecha_limite": false
+  }
+]
